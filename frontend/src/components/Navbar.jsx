@@ -23,24 +23,26 @@ const Navbar = () => {
 					fontWeight={"bold"}
 					textTransform={"uppercase"}
 					textAlign={"center"}
-					bgGradient={"linear(to-r, cyan.400, blue.500)"}
+					bgGradient={"linear(to-r, teal.400, green.500)"}
 					bgClip={"text"}
 				>
-					<Link to={"/"}>Product Store 🛒</Link>
+					<Link to={"/"}>🛍️ MyStore</Link>
 				</Text>
 
 				<HStack spacing={2} alignItems={"center"}>
 					<Link to={"/create"}>
-						<Button>
+						<Button colorScheme="teal" variant="solid">
 							<PlusSquareIcon fontSize={20} />
 						</Button>
 					</Link>
-					<Button onClick={toggleColorMode}>
-						{colorMode === "light" ? <IoMoon /> : <LuSun size='20' />}
+					<Button onClick={toggleColorMode} colorScheme="purple" variant="ghost">
+						{colorMode === "light" ? <IoMoon /> : <LuSun size="20" />}
 					</Button>
 				</HStack>
 			</Flex>
 		</Container>
 	);
 };
+
 export default Navbar;
+
